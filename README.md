@@ -3,6 +3,12 @@
 
 A machine learning project that analyzes public health indicators to identify patterns associated with diabetes status using Python, scikit-learn, XGBoost, and SHAP.
 
+## Live Demo
+
+Explore the interactive dashboard here:
+
+[Launch Diabetes Risk Prediction Dashboard](https://diabetes-risk-prediction-9o8xv8tsyavnbdbhswersx.streamlit.app/)
+
 ## Project Overview
 
 This project uses the CDC's 2015 Behavioral Risk Factor Surveillance System (BRFSS) health indicators dataset to explore factors associated with diabetes and build machine learning classification models.
